@@ -1,0 +1,7 @@
+project: savantenvs/aho-corasick
+target: packed
+duration: 90
+cmds:
+  - cmd: /mayhem/packed
+    libfuzzer: true
+    timeout: 5

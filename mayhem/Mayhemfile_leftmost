@@ -1,0 +1,7 @@
+project: savantenvs/aho-corasick
+target: leftmost
+duration: 90
+cmds:
+  - cmd: /mayhem/leftmost
+    libfuzzer: true
+    timeout: 5

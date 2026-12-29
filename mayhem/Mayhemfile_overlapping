@@ -1,0 +1,7 @@
+project: savantenvs/aho-corasick
+target: overlapping
+duration: 90
+cmds:
+  - cmd: /mayhem/overlapping
+    libfuzzer: true
+    timeout: 5

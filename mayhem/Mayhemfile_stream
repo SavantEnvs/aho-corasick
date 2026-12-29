@@ -1,0 +1,7 @@
+project: savantenvs/aho-corasick
+target: stream
+duration: 90
+cmds:
+  - cmd: /mayhem/stream
+    libfuzzer: true
+    timeout: 5

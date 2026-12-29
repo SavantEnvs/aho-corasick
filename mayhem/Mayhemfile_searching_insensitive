@@ -1,0 +1,7 @@
+project: savantenvs/aho-corasick
+target: searching-insensitive
+duration: 90
+cmds:
+  - cmd: /mayhem/searching_insensitive
+    libfuzzer: true
+    timeout: 5

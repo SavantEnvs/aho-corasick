@@ -1,0 +1,7 @@
+project: savantenvs/aho-corasick
+target: engines
+duration: 90
+cmds:
+  - cmd: /mayhem/engines
+    libfuzzer: true
+    timeout: 5

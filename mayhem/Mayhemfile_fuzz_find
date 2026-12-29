@@ -1,0 +1,7 @@
+project: savantenvs/aho-corasick
+target: fuzz-find
+duration: 90
+cmds:
+  - cmd: /mayhem/fuzz_find
+    libfuzzer: true
+    timeout: 5

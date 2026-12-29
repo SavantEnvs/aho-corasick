@@ -1,0 +1,7 @@
+project: savantenvs/aho-corasick
+target: differential
+duration: 90
+cmds:
+  - cmd: /mayhem/differential
+    libfuzzer: true
+    timeout: 5

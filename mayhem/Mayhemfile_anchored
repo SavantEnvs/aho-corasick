@@ -1,0 +1,7 @@
+project: savantenvs/aho-corasick
+target: anchored
+duration: 90
+cmds:
+  - cmd: /mayhem/anchored
+    libfuzzer: true
+    timeout: 5

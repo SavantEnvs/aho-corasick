@@ -1,0 +1,94 @@
+[package]
+publish = false
+name = "aho-corasick-mayhem-fuzz"
+version = "0.0.0"
+edition = "2021"
+
+# Prevent this from interfering with upstream's workspace/crate
+[workspace]
+members = ["."]
+
+[dependencies]
+aho-corasick = { path = "../.." }
+libfuzzer-sys = { version = "0.4", features = ["arbitrary-derive"] }
+
+[package.metadata]
+cargo-fuzz = true
+
+[[bin]]
+name = "fuzz_find"
+path = "fuzz_targets/fuzz_find.rs"
+test = false
+doc = false
+
+[[bin]]
+name = "find_one"
+path = "fuzz_targets/find_one.rs"
+test = false
+doc = false
+
+[[bin]]
+name = "leftmost"
+path = "fuzz_targets/leftmost.rs"
+test = false
+doc = false
+
+[[bin]]
+name = "replacing"
+path = "fuzz_targets/replacing.rs"
+test = false
+doc = false
+
+[[bin]]
+name = "searching"
+path = "fuzz_targets/searching.rs"
+test = false
+doc = false
+
+[[bin]]
+name = "searching_insensitive"
+path = "fuzz_targets/searching_insensitive.rs"
+test = false
+doc = false
+
+[[bin]]
+name = "overlapping"
+path = "fuzz_targets/overlapping.rs"
+test = false
+doc = false
+
+[[bin]]
+name = "stream"
+path = "fuzz_targets/stream.rs"
+test = false
+doc = false
+
+[[bin]]
+name = "packed"
+path = "fuzz_targets/packed.rs"
+test = false
+doc = false
+
+[[bin]]
+name = "differential"
+path = "fuzz_targets/differential.rs"
+test = false
+doc = false
+
+[[bin]]
+name = "anchored"
+path = "fuzz_targets/anchored.rs"
+test = false
+doc = false
+
+[[bin]]
+name = "engines"
+path = "fuzz_targets/engines.rs"
+test = false
+doc = false
+
+[[bin]]
+name = "replace_with"
+path = "fuzz_targets/replace_with.rs"
+test = false
+doc = false

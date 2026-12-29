@@ -1,0 +1,20 @@
+#![no_main]
+
+use libfuzzer_sys::{fuzz_target, Corpus};
+use aho_corasick::AhoCorasick;
+
+fuzz_target!(|data: &[u8]| -> Corpus {
+    if data.len() < 2 {
+        return Corpus::Reject;
+    }
+    let split = data[0] as usize % data.len().max(1);
+    let (patterns_bytes, haystack) = data.split_at(split);
+    let patterns: Vec<&[u8]> = patterns_bytes.split(|&b| b == 0).filter(|p| !p.is_empty()).collect();
+    if patterns.is_empty() {
+        return Corpus::Reject;
+    }
+    if let Ok(ac) = AhoCorasick::new(patterns) {
+        let _ = ac.find(haystack);
+    }
+    Corpus::Keep
+});

@@ -1,0 +1,7 @@
+project: savantenvs/aho-corasick
+target: replace-with
+duration: 90
+cmds:
+  - cmd: /mayhem/replace_with
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,7 @@
+project: savantenvs/aho-corasick
+target: find-one
+duration: 90
+cmds:
+  - cmd: /mayhem/find_one
+    libfuzzer: true
+    timeout: 5
